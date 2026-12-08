@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html>
+
+	<head>
+		<title>Iisan Travel Agency</title>
+	</head>
+		
+		<hr size="12" width 100% align="center" />
+		<h1 style="color: white; text-align: center;"> Issan Travel Agency </h1>
+		<hr size="12" width 100% align="center" />
+
+		<hr>
+
+		<h2 style="color: white; text-align: center;"> <b>Discover the Philippines!</b> </h2>
+
+		<p style="color: white; text-align: center; font-size: 18px;"> Discover the wonder and beauty of the Philippine Archipelago with Issan Travel Agency! 			</p>
+
+		<hr>
+
+		<h2 style="color: white; text-align: center;"> Popular Tourist Destinations</h2>
+
+		<ul>
+		<li>
+		<h3 style="color: white; text-align: center;"> Bicol </h3>
+		<p style="color: white; text-align: left; font-size: 18px;"> Discover the Bicol Region, a vibrant destination in the Philippines known for its stunning 		landscapes and rich culture. Visit Mayon Volcano, famous for its perfect cone shape. Explore the stunning beaches of Caramoan, ideal for island-hopping, 		snorkeling, and diving.</p>
+		<a href="https://visitbicol.ph/"> Visit Bicol </a> 
+		</li>
+
+		<li>
+		<h3 style="color: white; text-align: center;"> Palawan </h3>
+		<p style="color: white; text-align: left; font-size: 18px;">A prime tourist destination in the world known for its stunning natural wonders and warm 			locals, Palawan is acknowledged by Condé Nast Traveler and Travel + Leisure Magazine as the world’s best island on multiple occasions. The province 			boasts picturesque beaches, pristine rivers, scenic waterfalls, and many more wonders.</p>
+		<a href="https://www.tourism.gov.ph/destination/mimaropa/palawan/"> Visit Palawan </a> 
+		</li>
+
+		<li>
+		<h3 style="color: white; text-align: center;"> Cordillera </h3>
+		<p style="color: white; text-align: left; font-size: 18px;"> The Cordillera Administrative Region (CAR) is the only landlocked region in the Philippines, 		comprising six highland provinces: Abra, Apayao, Benguet, Ifugao, Kalinga, Mountain Province, and the highly urbanized City of Baguio, which also serves 		as the regional center of the region.</p>
+		<a href="https://www.tourism.gov.ph/destination/cordillera-administrative-region/"> Visit Cordillera </a>
+		</li>
+		</ul>
+
+		<hr>
+
+		<h2 style="color: white; text-align: center;"> Hotel and Tour Inquiries/Reservations</h2>
+
+		<p style="color: white; text-align: center; font-size: 18px;"> Need a place to stay?
+		Contact us for hotel reservations/bookings and other inquiries. </p>
+		
+		<a href="mailto:ethangueta01@gmail.com"> Email Us for Reservations
+		</a>
+		
+		<hr>
+
+		<p style="color: white; text-align: center; font-size: 18px;"> Thank you for choosing Iisan Travel Agency!</p>
+		<h2 style="color: white; text-align: center;"> Love the Philippines </h2>
+
+		<a href="https://share.google/qiHdMdIPAyvnRo3TV"> Background Image </a>
+		<hr>
+
+		<body background="Banaue.jpeg"; background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;">
+	
+		
+	</body>
+
+</html>

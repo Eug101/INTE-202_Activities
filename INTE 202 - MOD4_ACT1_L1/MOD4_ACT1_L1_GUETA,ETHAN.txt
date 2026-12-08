@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html>
+	<head> Activity #1 About Myself
+		<title> MODULE 4 ACT1 </title>
+	</head>
+		<body>
+		<h2> About Myself </h2>
+		<! - - ACTIVITY # 1: Create a basic HTML page containing 20 sentences about yourself - ->
+		<p> 1. My name is Ethan Ulrick D. Gueta. </p>
+		<p> 2. I currently live in Imus, Cavite. </p>
+		<p> 3. My favorite colors are blue, red, green, and black. </p>
+		<p> 4. I currently study at the Polytechnic University of the Philippines Sta. Mesa Campus. </p>
+		<p> 5. I am in the Department of Office Management and Information Technology under the Institute of Technology. </p>
+		<p> 6. I am an introvert, but I am willing to interact if necessary. </p>
+		<p> 7. My hobbies are watching, sometimes reading, and learning new things. </p>
+		<p> 8. My favorite OPM's include Philippine Geography, Pilipinas Kong Mahal, and other old and new OPM music.
+		<p> 9. My favorite J-pop artists include Yuzu, Bump of Chicken, etc. </p>
+		<p> 10. My favorite anime includes Hunter x Hunter, Inazuma Eleven, Spy x Family, Frieren, etc. </p>
+		<p> 11. I use social media apps such as Facebook, Instagram, Twitter, etc. </p>
+		<p> 12. I use streaming apps such as YouTube, Netflix, and Crunchyroll. </p>
+		<p> 13. <a href="https://music.youtube.com/watch?v=QkQKAQ2DOFA&si=3DeHT3p9RwMYa195&drli=1"> My current YT Music Song favorite. </a> <br/>
+		<p> 14. <a href="https://music.youtube.com/playlist?list=PLLj2Pzhe10vE&si=25AIcc6D13DEdBGc&drli=1"> My current Yt Music Mix playlist. </a> <br/>
+		<p> 15. I use the Microsoft Office suite, Google Workspace suite, and Canva for my assignments and activities. </p>
+		<p> 16. I primarily use my phone for coding during activities and other tasks.
+		<p> 17. I am still learning to code and how to fix or debug code properly. </p>
+		<p> 18. One of my favorite quotes of all time is a quote by Nelson Mandela about courage. </p>
+		<p> 19. My favorite anime characters are the following: Matsukaze Tenma, Fidio Aldena, Gon Freecs, and etc.
+		<p> 20. One of my desktop wallpapers is the background of this webpage <body style="background-image: url('Right X Right.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;">
+
+		</body>
+	<hr>
+</html>

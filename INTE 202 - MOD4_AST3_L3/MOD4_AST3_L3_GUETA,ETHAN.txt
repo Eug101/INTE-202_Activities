@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<title> PUP - NUP </title>
+	</head>
+
+    		<body>
+		<hr size="12" width 100% align="center" />
+		<h1 style="color: gold; text-align: center;"> PUP: The National Polytechnic University </h1>
+		<hr size="12" width 100% align="center" />
+
+		<h2 style="color: gold; text-align: center;"> Vision </h2>
+		<p style="color: white; text-align: center; font-size: 18px; font-style: italic;"> A Leading Comprehensive Polytechnic University in Asia </p>
+		
+		<hr>
+
+		<h2 style="color: gold; text-align: center;"> Mission Statement </h2>
+		<p style="color: white; text-align: center; font-size: 18px; font-style: italic;"> Advance an inclusive, equitable, and globally relevant Polytechnic education towards national development. </p>
+
+		<hr>
+
+		<h2 style="color: gold; text-align: center;"> Philosophy </h2>
+		<p style="color: white; text-align: center; font-size: 18px; font-style: italic;"> AAs a State University, the PUP believes that education is an instrument for the development of the citizenry and for the enhancement of nation building. It believes that the meaningful growth and transformation of the country are best achieved in an atmosphere of brotherhood, peace, freedom, justice and a nationalist-oriented education imbued with the spirit of humanist internationalism. </p>
+
+		<hr>
+
+		<h2 style="color: gold; text-align: left;"> Ten Pillars </h2>
+
+		<ol style=" color: white; text-align: center; font-size: 18px;" >
+		<li>Dynamic, Transformational, and Responsible Leadership</li>
+		<li>Responsive and Innovative Curricula and Instruction</li>
+		<li>Enabling and Productive Learning Environment</li>
+		<li>Holistic Student Development and Engagement</li>
+		<li>Empowered Faculty Members and Employees</li>
+		<li>Vigorous Research Production and Utilization</li>
+		<li>Global Academic Standards and Excellence</li>
+		<li>Synergistic, Productive, Strategic Networks and Partnerships</li>
+		<li>Active and Sustained Stakeholders' Engagement</li>
+		<li>Sustainable Social Development Programs and Projects</li>
+		</ol>
+
+		<hr>
+
+		<h2 style="color: gold; text-align: left;"> Shared Values </h2>
+
+		<ul style=" color: white; text-align: center; font-size: 18px;" >
+		<li><b>Integrity and Accountability:</b> We exhibit honesty, incorruptibility, irreproachable conduct, and fidelity to sound moral and ethical values with full knowledge that public office is public trust and we are accountable to the people at all times. </li>
+		<li><b>Nationalism:</b> We instill a sense of national consciousness to develop citizenry dedicated to serve the Republic. </li>
+		<li><b>Sense of Service:</b> We are committed to perform our duties as public servants with an inherent desire to be of service to others. </li>
+		<li><b>Passion for Learning and Innovation:</b> We commit to steadfastly create new knowledges, methods, and mindsets to develop innovative solutions to societal problems.​ </li>
+		<li><b>Inclusivity:</b> We create an academic community that openly embraces individuals regardless of their background where they feel valued, respected, and have equal opportunities. </li>
+		<li><b>Respect for Human Rights and the Environment:</b> We acknowledge that human rights and the environment are intertwined; human rights cannot be enjoyed without a safe, clean, and healthy environment. </li>
+		<li><b>Excellence:</b> We aim for outstanding performance in teaching and learning, research, extension services and community engagements, and internal governance. </li>
+		<li><b>Democracy:</b> We operate under a system where participatory and inclusive decision making, open dialogue, and respect for diverse perspectives prevail. </li>
+		</ul>
+
+		<hr>
+
+		<h2 style="color: gold; text-align: center;"> "Mula sa Iyo Para sa Bayan" </h2>
+
+		<hr size="12" width 100% align="center" />
+		<p style="color: gold; text-align: center;"> THE COUNTRY'S 1ST POLYTECHNIC U </p>
+		<hr size="12" width 100% align="center" />
+
+		<a href="https://www.pup.edu.ph/about/logosymbols"> PUP Logo and Symbols </a> <br/>
+		<a href="https://www.pup.edu.ph/about/"> About PUP </a> <br/>
+		<a href="https://www.pup.edu.ph/president/vision"> PUP Mission and Vision </a> <br/>
+		<a href="https://www.pup.edu.ph/about/vm"> Vision and Mission <br/>
+		<a href="https://montantebernadette.yolasite.com/pup-philosophy.php"> PUP Philosophy </a> <br/>
+
+		<body style="background-image: url('PUP Background.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;">
+
+
+		</body>
+	
+</html>
